@@ -1,8 +1,7 @@
 # Cybersecurity Portfolio
 
-I'm Roosevelt Bouldin. I built this home lab to get hands-on with the work an Information System Security Officer (ISSO) does. I scan, check settings, watch logs, track what's wrong and prove what got fixed.
+I built this home lab to get hands-on with what an Information System Security Officer (ISSO) does. I scanned, checked settings, watched logs, tracked what was wrong and proved what got fixed.
 
-Everything here is from my own lab. None of it is from an employer. It's still in progress.
 
 ## Finished Projects
 
@@ -22,6 +21,6 @@ Everything here is from my own lab. None of it is from an employer. It's still i
 
 One Windows Server 2022 domain controller on an isolated network with no internet. Nessus and Splunk run in Docker on my laptop.
 
-## Contact
 
-[LinkedIn](https://www.linkedin.com/in/rbouldin3/)
+
+
