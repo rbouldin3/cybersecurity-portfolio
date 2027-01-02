@@ -64,8 +64,8 @@ Then I'd fix the directory access logging. You can't investigate what was never 
 ## What's Still Open
 
 - Password length and directory access logging are in my POA&M.
-- The override setting (V-254449) and account lockout (V-254286) came up during this work. I'm adding both to my POA&M with my next scan.
+- The override setting (V-254449) and account lockout (V-254286) came up during this work. Both are in my POA&M now.
 
 ## Limits
 
-This was a small starting set. I checked 5 of the 277 requirements in this STIG by hand on one server. It does not mean the server is STIG compliant. An automated SCAP scan is next so I can check a lot more of them.
+This was a small starting set. I checked 5 of the 277 requirements in this STIG by hand on one server. It does not mean the server is STIG compliant. After this I ran an automated scan to check a lot more of them, and it agreed with all five of my results. That project is [here](SCAP_and_RMF_Case_Study.md).
